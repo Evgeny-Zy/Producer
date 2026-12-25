@@ -1,0 +1,15 @@
+[
+  {
+    "email": "maestro@yandex.ru",
+    "title": "Валенки",
+    "amount": 11,
+    "status": "ACCEPTED"
+  },
+
+  {
+    "email": "graph@mail.ru",
+    "title": "Утюг",
+    "amount": -1,
+    "status": "REJECTED"
+  }
+]
